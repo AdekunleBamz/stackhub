@@ -1,5 +1,8 @@
 # StackHub - DeFi Platform on Stacks
 
+[![Contracts CI](https://github.com/AdekunleBamz/stackhub/actions/workflows/contracts.yml/badge.svg)](https://github.com/AdekunleBamz/stackhub/actions/workflows/contracts.yml)
+[![Frontend CI](https://github.com/AdekunleBamz/stackhub/actions/workflows/frontend.yml/badge.svg)](https://github.com/AdekunleBamz/stackhub/actions/workflows/frontend.yml)
+
 ![Stacks Connected](https://img.shields.io/badge/Stacks-Connected-purple.svg)
 ![License](https://img.shields.io/badge/License-MIT-blue.svg)
 
